@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fbfbf8" />
+    <meta
+      name="description"
+      content="Путь через прибайкальскую степь к Малому Морю, затем в Хужир. На острове — прогулка к мысу Бурхан и скале Шаманке. Переправа и программа зависят от сезона."
+    />
+    <title>Ольхон за один день — БайкалПрофиТур</title>
+    <link rel="icon" href="/baikalvisa-pages/mark.svg" />
+    <link rel="preload" as="image" href="/baikalvisa-pages/img/olkhon.webp" />
+    <script defer src="/baikalvisa-pages/booking.js"></script>
+    <script defer src="/baikalvisa-pages/navigation.js"></script>
+    <script defer src="/baikalvisa-pages/app.js"></script>
+    <link rel="stylesheet" crossorigin href="/baikalvisa-pages/assets/navigation-CiERBsp2.css">
+    <link rel="stylesheet" crossorigin href="/baikalvisa-pages/assets/booking-CvIdWxxh.css">
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" />
+          <circle cx="12" cy="10" r="2" />
+        </symbol>
+        <symbol id="clock" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="8.5" />
+          <path d="M12 6.8V12l3.8 2.4" />
+        </symbol>
+        <symbol id="way" viewBox="0 0 24 24">
+          <circle cx="5" cy="17.5" r="2" />
+          <circle cx="19" cy="6.5" r="2" />
+          <path d="M7 18h8a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h8" />
+        </symbol>
+        <symbol id="chat" viewBox="0 0 24 24">
+          <path
+            d="M20 11a8 8 0 0 1-8 8c-1.5 0-3-.3-4.2-1L3 19l1.1-4.4A8 8 0 1 1 20 11Z"
+          />
+          <path d="M8 10h8m-8 3h5" />
+        </symbol>
+        <symbol id="compass" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" />
+          <path d="m15.8 8.2-2.2 5.4-5.4 2.2 2.2-5.4Z" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </symbol>
+        <symbol id="menu" viewBox="0 0 24 24">
+          <path d="M3 8h18M3 16h18" />
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#content">К содержанию</a>
+    <header class="masthead">
+  <div class="page mx-auto head items-center">
+    <a
+      class="brand flex items-center"
+      href="/baikalvisa-pages/"
+      aria-label="БайкалПрофиТур, на главную"
+    >
+      <img src="/baikalvisa-pages/mark.svg" alt="" width="50" height="50" /><b>БайкалПрофиТур</b>
+    </a>
+    <nav id="main-nav" aria-label="Основная навигация">
+      <div>
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="destinations"
+        >
+          Куда поехать
+        </button>
+        <div class="mega" id="destinations" hidden>
+          <div class="page mx-auto explore">
+            <div class="choices" role="group" aria-label="Подобрать поездку">
+              <button aria-pressed="true" aria-controls="by-place">
+                По местам
+              </button>
+              <button aria-pressed="false" aria-controls="by-season">
+                По сезонам
+              </button>
+              <button aria-pressed="false" aria-controls="by-type">
+                По формату
+              </button>
+              <a class="btn btn-text" href="/baikalvisa-pages/catalog/">Все маршруты →</a>
+            </div>
+            <div class="nav-columns places" id="by-place">
+              <div>
+                <img src="/baikalvisa-pages/img/olkhon.webp" loading="lazy" alt="" /><b
+                  >Остров Ольхон</b
+                >
+                <a href="/baikalvisa-pages/excursions/olhon-vo-vsei-krase-za-1-den/"
+                  >Ольхон за один день</a
+                >
+                <a href="/baikalvisa-pages/tours/ostrov-olkhon/">Три дня на Ольхоне</a>
+                <a href="/baikalvisa-pages/tours/vesennij-fotomarshrut/">Весенний фотомаршрут</a>
+              </div>
+              <div>
+                <img src="/baikalvisa-pages/img/rail.webp" loading="lazy" alt="" /><b
+                  >Листвянка и КБЖД</b
+                >
+                <a href="/baikalvisa-pages/excursions/ekskursiya-v-p-listvyanka/"
+                  >Знакомство с Листвянкой</a
+                >
+                <a href="/baikalvisa-pages/excursions/ekskursiya-vdol-kbzhd-na-katere/"
+                  >Вдоль КБЖД на катере</a
+                >
+              </div>
+              <div>
+                <img src="/baikalvisa-pages/img/ice.webp" loading="lazy" alt="" /><b
+                  >Большое Голоустное</b
+                >
+                <a href="/baikalvisa-pages/excursions/progulka-v-ledovom-kosmose/"
+                  >Прогулка в ледовом космосе</a
+                >
+              </div>
+            </div>
+            <div class="nav-columns places" id="by-season" hidden>
+              <div>
+                <img src="/baikalvisa-pages/img/spring/sunrise.webp" loading="lazy" alt="" /><b
+                  >Весна</b
+                >
+                <a href="/baikalvisa-pages/tours/vesennij-fotomarshrut/">Весенний фотомаршрут</a>
+                <a href="/baikalvisa-pages/excursions/ekskursiya-v-p-listvyanka/"
+                  >Знакомство с Листвянкой</a
+                >
+              </div>
+              <div>
+                <img src="/baikalvisa-pages/img/burhan.webp" loading="lazy" alt="" /><b
+                  >Лето и осень</b
+                >
+                <a href="/baikalvisa-pages/tours/ostrov-olkhon/">Три дня на Ольхоне летом</a>
+                <a href="/baikalvisa-pages/excursions/ekskursiya-vdol-kbzhd-na-katere/"
+                  >Летом на катере вдоль КБЖД</a
+                >
+                <a href="/baikalvisa-pages/excursions/olhon-vo-vsei-krase-za-1-den/"
+                  >Ольхон за один день</a
+                >
+              </div>
+              <div>
+                <img src="/baikalvisa-pages/img/ice.webp" loading="lazy" alt="" /><b>Зима</b>
+                <a href="/baikalvisa-pages/excursions/progulka-v-ledovom-kosmose/"
+                  >Прогулка в ледовом космосе</a
+                >
+                <a href="/baikalvisa-pages/excursions/olhon-vo-vsei-krase-za-1-den/"
+                  >Ольхон за один день</a
+                >
+              </div>
+            </div>
+            <div class="nav-columns places" id="by-type" hidden>
+              <div>
+                <img src="/baikalvisa-pages/img/listvyanka.webp" loading="lazy" alt="" /><b
+                  >На один день</b
+                >
+                <a href="/baikalvisa-pages/catalog/?type=excursions">Все экскурсии</a>
+                <a href="/baikalvisa-pages/excursions/ekskursiya-v-p-listvyanka/"
+                  >Листвянка и Тальцы</a
+                >
+                <a href="/baikalvisa-pages/excursions/olhon-vo-vsei-krase-za-1-den/"
+                  >Ольхон из Иркутска</a
+                >
+              </div>
+              <div>
+                <img src="/baikalvisa-pages/img/olkhon.webp" loading="lazy" alt="" /><b
+                  >С ночёвкой</b
+                >
+                <a href="/baikalvisa-pages/catalog/?type=tours">Все туры</a>
+                <a href="/baikalvisa-pages/tours/ostrov-olkhon/">Ольхон на выходные</a>
+                <a href="/baikalvisa-pages/tours/vesennij-fotomarshrut/">Фототур на пять дней</a>
+              </div>
+              <div>
+                <img src="/baikalvisa-pages/img/rail.webp" loading="lazy" alt="" /><b>По воде</b>
+                <a href="/baikalvisa-pages/excursions/ekskursiya-vdol-kbzhd-na-katere/"
+                  >На катере вдоль КБЖД</a
+                >
+                <a href="https://baikalvisa.ru/cruises/personal-charter/"
+                  >Семейные круизы ↗</a
+                >
+                <a href="https://baikalvisa.ru/ships/">Аренда корабля ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="https://baikalvisa.ru/akcii/">Горящие предложения</a>
+      <a href="/baikalvisa-pages/exclusive/">Эксклюзивные</a>
+      <a href="https://baikalvisa.ru/transport/">Трансфер</a>
+      <a href="https://baikalvisa.ru/company/">О нас</a>
+    </nav>
+    <button
+      type="button"
+      class="btn btn-secondary header-contact"
+      data-contact="general"
+      aria-haspopup="dialog"
+      commandfor="contact-dialog"
+      command="show-modal"
+    >
+      Хочу на Байкал
+    </button>
+    <button
+      class="menu"
+      type="button"
+      aria-controls="main-nav"
+      aria-label="Меню"
+      aria-expanded="false"
+    >
+      <svg class="icon" aria-hidden="true"><use href="#menu" /></svg>
+    </button>
+  </div>
+</header>
+
+    <main id="content" class="page mx-auto">
+      <article class="itinerary">
+        <nav class="crumbs" aria-label="Хлебные крошки">
+          <a href="/baikalvisa-pages/">Главная</a><span> / </span
+          ><a href="/baikalvisa-pages/catalog/">Все маршруты</a> <span> / </span
+          ><a href="/baikalvisa-pages/catalog/?type=excursions">Экскурсии</a>
+        </nav>
+        <header class="media-heading">
+          <h1>Ольхон за один день</h1>
+        </header>
+        <div class="trip-grid">
+          <section
+            class="gallery"
+            aria-label="Фото и видео маршрута"
+            tabindex="0"
+          >
+            <div class="gallery-stage">
+              <figure data-slide>
+                <img
+                  src="/baikalvisa-pages/img/olkhon.webp"
+                  alt="Скалистый берег Ольхона"
+                  fetchpriority="high"
+                />
+              </figure>
+              <figure data-slide hidden>
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  poster="/baikalvisa-pages/img/olkhon.webp"
+                  src="/baikalvisa-pages/media/olkhon.mp4"
+                  aria-label="Видеоэтюд из фотографии. Скалистый берег Ольхона"
+                ></video>
+              </figure>
+              <figure data-slide hidden>
+                <img
+                  loading="lazy"
+                  src="/baikalvisa-pages/img/burhan.webp"
+                  alt="Мыс Бурхан на Ольхоне"
+                />
+              </figure>
+            </div>
+            <div class="gallery-controls">
+              <div class="thumbnails">
+                <button
+                  type="button"
+                  data-slide-to="0"
+                  aria-label="Фото: Скалистый берег Ольхона"
+                  aria-pressed="true"
+                >
+                  <img alt="" src="/baikalvisa-pages/img/olkhon.webp" /></button
+                ><button
+                  type="button"
+                  data-slide-to="1"
+                  aria-label="Видео: Видеоэтюд · 0:06"
+                  aria-pressed="false"
+                >
+                  <img alt="" src="/baikalvisa-pages/img/olkhon.webp" /><span>▶</span></button
+                ><button
+                  type="button"
+                  data-slide-to="2"
+                  aria-label="Фото: Мыс Бурхан на Ольхоне"
+                  aria-pressed="false"
+                >
+                  <img alt="" src="/baikalvisa-pages/img/burhan.webp" />
+                </button>
+              </div>
+              <span class="gallery-count" aria-live="polite">1 / 3</span
+              ><button data-prev aria-label="Предыдущий слайд">‹</button
+              ><button data-next aria-label="Следующий слайд">›</button>
+            </div>
+          </section>
+          <aside class="route-info" aria-label="Условия поездки" id="trip-info">
+            <dl class="route-facts">
+  <div>
+    <dt>
+      <svg class="icon" aria-hidden="true">
+        <use href="#clock" /></svg
+      >Длительность
+    </dt>
+    <dd>1 день</dd>
+  </div>
+  <div>
+    <dt>
+      <svg class="icon" aria-hidden="true"><use href="#pin" /></svg>Отправление
+    </dt>
+    <dd>Из Иркутска</dd>
+  </div>
+  <div>
+    <dt>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="3" />
+        <path d="M7.5 3v4m9-4v4M3 10h18" /></svg
+      >Сезон
+    </dt>
+    <dd>Круглый год</dd>
+  </div>
+</dl>
+
+            <dl class="route-details">
+              <div>
+                <dt>Формат</dt>
+                <dd>С гидом</dd>
+              </div>
+              <div>
+                <dt>Группа летом</dt>
+                <dd>До 8 человек</dd>
+              </div>
+              <div>
+                <dt>Выезд</dt>
+                <dd>06:30</dd>
+              </div>
+              <div>
+                <dt>Возвращение</dt>
+                <dd>22:30–23:00</dd>
+              </div>
+            </dl>
+            <p class="route-price">от <strong>15 000 ₽</strong> за человека</p>
+            <div class="route-actions">
+  <button
+    class="btn btn-primary"
+    type="button"
+    data-booking
+    aria-haspopup="dialog"
+    aria-controls="booking-dialog"
+  >
+    Забронировать
+  </button>
+  <button
+    class="btn btn-secondary ask"
+    type="button"
+    data-contact="route"
+    title="Задать вопрос о поездке"
+    aria-haspopup="dialog"
+    commandfor="contact-dialog"
+    command="show-modal"
+  >
+    <svg class="icon" aria-hidden="true"><use href="#chat" /></svg>
+    <span class="sr">Задать вопрос</span>
+  </button>
+</div>
+
+          </aside>
+          <div class="trip-copy">
+            <p class="route-introduction">
+              Путь через прибайкальскую степь к Малому Морю, затем в Хужир. На
+              острове — прогулка к мысу Бурхан и скале Шаманке. Переправа и
+              программа зависят от сезона.
+            </p>
+            <section class="program">
+              <h2>Маршрут экскурсии</h2>
+              <ol>
+                <li>
+                  <span class="step">01</span>
+                  <div>
+                    <h3>Дорога к Малому Морю</h3>
+                    <p>Из Иркутска едем через степь к побережью Малого Моря.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="step">02</span>
+                  <div>
+                    <h3>Хужир</h3>
+                    <p>
+                      После переправы продолжаем путь через остров до Хужира.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span class="step">03</span>
+                  <div>
+                    <h3>Мыс Бурхан</h3>
+                    <p>Выходим к скале Шаманке и гуляем по берегу.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="step">04</span>
+                  <div>
+                    <h3>Возвращение в Иркутск</h3>
+                    <p>
+                      По программе туроператора летом приезжаем около 22:30,
+                      зимой — около 23:00. Уточните время на вашу дату.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+              <a
+                class="operator-link"
+                href="https://baikalvisa.ru/excursions/olhon-vo-vsei-krase-za-1-den/"
+                >Программа у туроператора ↗</a
+              >
+            </section>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer" id="about">
+  <div class="page mx-auto">
+    <div class="footer-main">
+      <div class="footer-contacts">
+        <a href="/baikalvisa-pages/" class="brand flex items-center"
+          ><img src="/baikalvisa-pages/mark.svg" width="46" height="46" alt="" /><b
+            >БайкалПрофиТур</b
+          ></a
+        >
+        <a class="phone" href="tel:+73952550464">+7 (3952) 550-464</a>
+        <a href="mailto:booking@baikalvisa.ru">booking@baikalvisa.ru</a>
+        <address>
+          664075, Иркутск<br />ул. Дальневосточная, 164/5, офис 8
+        </address>
+        <div class="socials flex flex-wrap gap-5">
+          <a href="https://t.me/baikalprofi">Telegram ↗</a>
+          <a href="https://vk.com/baikal_profi_tour">ВКонтакте ↗</a>
+          <a
+            href="https://max.ru/u/f9LHodD0cOLfbLoAMVGgVuUjAMwTPD9KxcwfT60S8-UzqLQQe0kdjLwAP6I"
+            >MAX ↗</a
+          >
+        </div>
+      </div>
+      <nav aria-label="Туристам">
+        <h3>Туристам</h3>
+        <a href="/baikalvisa-pages/catalog/?type=tours">Туры на Байкал</a>
+        <a href="/baikalvisa-pages/catalog/?type=excursions">Экскурсии</a>
+        <a href="/baikalvisa-pages/#offers">Горящие предложения</a>
+        <a href="https://baikalvisa.ru/transport/">Трансфер</a>
+        <a href="https://baikalvisa.ru/hotels/">Проживание</a>
+        <a href="https://baikalvisa.ru/company/oplata-online/">Оплата онлайн</a>
+        <a href="https://tickets.baikalvisa.ru/">Билетная витрина ↗</a>
+      </nav>
+      <nav aria-label="О компании">
+        <h3>О компании</h3>
+        <a href="https://baikalvisa.ru/company/">О нас</a>
+        <a href="https://baikalvisa.ru/team/">Команда</a>
+        <a href="https://baikalvisa.ru/articles/feedback/">Отзывы</a>
+        <a href="https://baikalvisa.ru/company/loyaln/">Программа лояльности</a>
+        <a href="/baikalvisa-pages/#partners">Наши партнёры</a>
+        <a href="https://baikalvisa.ru/articles/vakansii/">Вакансии</a>
+      </nav>
+      <nav id="agents" aria-label="Турагентам">
+        <h3>Турагентам</h3>
+        <a href="https://forms.yandex.ru/u/6750911290fa7b67db24c864/"
+          >Стать партнёром ↗</a
+        >
+        <a href="https://baikalvisa.ru/articles/stati-o-baikale/"
+          >Материалы о Байкале</a
+        >
+        <a href="tel:+79397941809">+7 (939) 794-18-09</a>
+        <a href="mailto:rezvanova@baikalvisa.ru">rezvanova@baikalvisa.ru</a>
+      </nav>
+    </div>
+    <div class="footer-legal">
+      <span>© ООО «БайкалПрофиТур»</span>
+      <a href="https://baikalvisa.ru/publichnaya_oferta.pdf"
+        >Публичная оферта</a
+      >
+      <a href="https://baikalvisa.ru/polzovatelskoe_soglashenie.pdf"
+        >Пользовательское соглашение</a
+      >
+      <a href="https://baikalvisa.ru/politika_raboty_s_personalnymi_dannymi.pdf"
+        >Обработка данных</a
+      >
+      <a href="https://baikalvisa.ru/politika_kuki.pdf">Файлы cookie</a>
+    </div>
+  </div>
+</footer>
+
+    <dialog id="contact-dialog" aria-labelledby="contact-title">
+      <form method="dialog">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="#close" /></svg>
+        </button>
+      </form>
+      <div class="dialog-body contact-body">
+        <h2 id="contact-title">Связаться с нами</h2>
+        <p id="contact-description">
+          Поможем выбрать экскурсию и уточнить даты поездки.
+        </p>
+        <div class="contact-links">
+          <a href="tel:+73952550464"
+            ><span>Позвонить</span><strong>+7 (3952) 550-464</strong></a
+          >
+          <a id="contact-email" href="mailto:booking@baikalvisa.ru"
+            ><span>Написать на почту</span
+            ><strong>booking@baikalvisa.ru</strong></a
+          >
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="booking-dialog" aria-labelledby="booking-title booking-route">
+  <form method="dialog">
+    <button class="close" aria-label="Закрыть заявку">
+      <svg class="icon" aria-hidden="true"><use href="#close" /></svg>
+    </button>
+  </form>
+  <div class="booking-layout">
+    <div class="booking-trip">
+      <img alt="" />
+      <strong id="booking-route"></strong>
+      <p class="flex flex-wrap items-center">
+        <svg class="icon" aria-hidden="true"><use href="#clock" /></svg>
+        <span data-duration></span>
+        <span data-price aria-live="polite"></span>
+      </p>
+    </div>
+    <div class="booking-body">
+      <h2 id="booking-title" tabindex="-1" autofocus>Заявка на поездку</h2>
+      <form id="booking-form" method="dialog" novalidate>
+        <div class="booking-fields">
+          <label>
+            Желаемая дата
+            <span class="booking-date">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="16" rx="3" />
+                <path d="M7.5 3v4m9-4v4M3 10h18" />
+              </svg>
+              <input
+                type="date"
+                name="date"
+                required
+                aria-describedby="date-error"
+              />
+              <span aria-hidden="true">Выбрать дату</span>
+            </span>
+            <small id="date-error"></small>
+          </label>
+          <div
+            class="booking-guests"
+            role="group"
+            aria-labelledby="guests-label"
+          >
+            <span id="guests-label">Участники</span>
+            <div class="booking-counter">
+              <button
+                type="button"
+                data-less
+                aria-label="Уменьшить число участников"
+              >
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 12h14" />
+                </svg>
+              </button>
+              <output name="guests" aria-labelledby="guests-label"></output>
+              <button
+                type="button"
+                data-more
+                aria-label="Увеличить число участников"
+              >
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5v14" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <label>
+          Ваше имя
+          <input
+            name="name"
+            autocomplete="given-name"
+            placeholder="Как к вам обращаться?"
+            required
+            maxlength="80"
+            aria-describedby="name-error"
+          />
+          <small id="name-error"></small>
+        </label>
+        <label>
+          Телефон
+          <input
+            name="phone"
+            type="tel"
+            autocomplete="tel"
+            placeholder="+7 (___) ___-__-__"
+            required
+            maxlength="25"
+            aria-describedby="phone-error"
+          />
+          <small id="phone-error"></small>
+        </label>
+        <div>
+          <button class="btn btn-primary" type="submit">
+            Проверить данные
+          </button>
+          <p class="booking-hint">Дату и стоимость уточним по телефону</p>
+        </div>
+      </form>
+      <section class="booking-review" hidden>
+        <dl>
+          <div>
+            <dt>Желаемая дата</dt>
+            <dd data-value="date"></dd>
+          </div>
+          <div>
+            <dt>Участники</dt>
+            <dd data-value="guests"></dd>
+          </div>
+          <div>
+            <dt>Имя</dt>
+            <dd data-value="name"></dd>
+          </div>
+          <div>
+            <dt>Телефон</dt>
+            <dd data-value="phone"></dd>
+          </div>
+        </dl>
+        <p>
+          Это макет. Заявка не отправлена. Чтобы забронировать поездку,
+          позвоните нам.
+        </p>
+        <a class="btn btn-primary" href="tel:+73952550464"
+          >Позвонить +7 (3952) 550-464</a
+        >
+        <button class="btn btn-text" type="button" data-edit>
+          Изменить данные
+        </button>
+      </section>
+    </div>
+  </div>
+</dialog>
+
+  </body>
+</html>
